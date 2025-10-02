@@ -35,7 +35,7 @@ case3=['bull','terrorist','kill','thick','breed','swear','useless','spit','clout
 
 case4=['hole','cri','german','disgust','pound','smash','capri','sever','femal','choke','gal','men','hang','beat','lil','closet','mental','spread','inclus','penalti','short','first','freaki','punch','face','muslim','illeg','christian','daddi']
 
-case5=['wish','huge','no','call','damn','photo','free','enjoy','deserv','not','except','peopl','go','outsid','unlock','potenti','small','act','make','out','father','big','posit','black','way',
+case5=['check','huge','no','call','damn','photo','free','enjoy','deserv','not','except','peopl','go','outsid','unlock','potenti','small','act','make','out','father','big','posit','black','way',
 ]
 
 
